@@ -21,5 +21,4 @@ def power(a,b):
 def log(x):
     return np.log(x)
 
-
-
+print ("OK now Desh Deepak is feeling that Deepak 2 is not very good \n he is adding very simple function, so Desh has hired Deepak 3 for \n writing more complex function ")
