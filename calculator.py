@@ -1,3 +1,5 @@
+import numpy as np
+
 def add(x,y):
     return (x+y)
 
@@ -15,3 +17,9 @@ print("Desh Deepak was working on these files but in order to create \n some mor
 
 def power(a,b):
     return a**b
+
+def log(x):
+    return np.log(x)
+
+
+
