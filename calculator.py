@@ -11,3 +11,7 @@ def divide(a,b):
     return a/b
 
 print("Desh Deepak was working on these files but in order to create \n some more complex functions he has taken a break for \n working on his mathmatical skills\n meanwhile,he has hired deepak2 \n for continung his calculator project")
+
+
+def power(a,b):
+    return a**b
