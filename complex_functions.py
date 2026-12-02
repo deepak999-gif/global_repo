@@ -14,3 +14,5 @@ print("we will create a repo on github and name it as global repo")
 print("In order to understand in more good manner i am also addind another remote reop \n which exists on my local computer")
 print("the name of this repo is local repo ")
 print("I am deepak 4 and i have created a new branch called tanh and i will try to write my function in that branch")
+def tanh(x):
+    return (np.exp(x)-np.exp(-x))/(np.exp(x)+np.exp(-x))
